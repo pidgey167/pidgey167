@@ -21,10 +21,7 @@ Join me on my journey. I document the reality—the errors, the logic building, 
 <p align="left">
 <a href="https://www.linkedin.com/in/prajyot-pidgey" target="blank">
   <img align="center" src="https://img.shields.io/badge/LinkedIn-Prajyot_Pidgey-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="prajyot-pidgey" />
-</a>
-<a href="https://www.youtube.com/@PrajyotInJapan" target="blank">
-  <img align="center" src="https://img.shields.io/badge/YouTube-Prajyot_In_Japan-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="PrajyotInJapan" />
-</a>
+
 <a href="https://www.instagram.com/pidgey_167/" target="blank">
   <img align="center" src="https://img.shields.io/badge/Instagram-@Pidgey__167-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="pidgey_167" />
 </a>
