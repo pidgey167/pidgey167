@@ -1,6 +1,6 @@
 # 🦅 Hi there, I'm Pidgey!
 
-### 👨‍💻 2nd Year Student @ GGSIPU (ADGIPS) | 🇯🇵 Aspiring METI Intern 2027
+### 👨‍💻 3rd Year Student @ GGSIPU (ADGIPS) | 🇯🇵 Aspiring METI Intern 
 
 I am an engineering student from New Delhi, documenting my journey from "Zero" to "Machine Learning Engineer in Japan." I believe in hard work, discipline, and building in public.
 
@@ -9,7 +9,7 @@ I am an engineering student from New Delhi, documenting my journey from "Zero" t
 ### 🚀 The Mission: Project METI
 I am currently following a strict roadmap to crack the METI Government Internship in Japan.
 
-- **🌱 Currently Learning:** Python (Data Structures), Japanese (JLPT N5)
+- **🌱 Currently Learning:** Python (Backend Development), Japanese (JLPT N5)
 - **🔭 Working On:** Japanese Vocabulary Quiz App, Mini-Projects
  
 
